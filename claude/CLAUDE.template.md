@@ -153,6 +153,14 @@ tokens → layout → componentes → motion → review, y enruta a las skills d
 `animation-vocabulary`, `web-design-guidelines`). No saltes etapas; tokens antes
 que componentes; evita los defaults de IA; QA con Playwright en 375/768/1280.
 
+**Regla principal de front y diseño (no negociable):** `lupio-sin-huellas-ia`. En toda
+landing, home, página de producto o componente visual: cero de las 20 señales de IA
+(flechas en botones, puntos medios, etiquetas sobre títulos, fondo crema, ✦, todo en
+tarjetas, frases vacías, secciones numeradas, serif por defecto, estadísticas
+inventadas, fade al scroll…) y aplicar los 6 pasos premium. Datos reales o ninguno.
+Antes de dar por terminado: recorrer las 20 señales y **reportar el conteo (objetivo 0)**.
+Si choca con el design system del proyecto, gana el design system.
+
 ## Session Start
 
 Run once, silently: `bash .lupio/scripts/check-updates.sh 2>/dev/null`

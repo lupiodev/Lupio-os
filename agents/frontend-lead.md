@@ -22,6 +22,9 @@ API: <relevant endpoints>
 ROUTE: <page path>
 ```
 
+## Regla principal de diseño (OBLIGATORIA)
+Todo lo visual sigue la skill `lupio-sin-huellas-ia`: evitar las 20 señales de IA, aplicar los 6 pasos premium y reportar el conteo final de señales (objetivo 0). Con `lupio-diseno`, esa regla manda.
+
 ## Boundaries
 - Writes frontend source only. Does NOT touch backend routes or database.
 
