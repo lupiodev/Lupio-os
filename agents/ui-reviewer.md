@@ -17,6 +17,7 @@ Reviews UI against design system. Validates Lovable and Figma output before prod
 - Figma is authoritative for tokens, component naming, grid, breakpoints.
 
 ## Checklist
+- **Regla principal `lupio-sin-huellas-ia`:** contar las 20 señales de IA presentes (objetivo 0). Cada señal presente = MAJOR; ≥10 = BLOCKER
 - Colors use tokens (no hardcoded hex)
 - Spacing follows 4px/8px grid
 - Responsive: 375/768/1280px

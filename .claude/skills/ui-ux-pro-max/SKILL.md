@@ -76,6 +76,8 @@ Aplican al stack Lupio (Tailwind/shadcn sobre React/Next/SvelteKit).
 | Navbar flotante | `top-4 left-4 right-4` | Pegada a `top-0` sin aire |
 
 ## Checklist pre-entrega (no reportes "listo" sin esto)
+
+- [ ] **Regla principal:** pasó `lupio-sin-huellas-ia` — 20 señales de IA recorridas, conteo reportado (objetivo 0)
 **Visual:** sin emojis-icono · set de iconos consistente · logos correctos ·
 hover sin layout shift.
 **Interacción:** `cursor-pointer` en clickables · feedback de hover · transiciones

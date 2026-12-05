@@ -29,6 +29,11 @@ adaptado. Se conservan sus licencias. Gracias a los autores.
 | `emilkowalski/skills` → `emil-design-eng` | Se solapa con `apple-design`; incluye un "gate" de respuesta inicial que estorba en el flujo de Lupio. Disponible en el repo original si se quiere. |
 | [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) (MIT) | Enfocada en producción cinematográfica / video / slides / PPTX con TTS y render, no en UI de aplicación web. Fuera del alcance de "diseñar interfaces". Reconsiderar si Lupio necesita diseño de presentaciones/marketing en video. |
 
+## Regla principal propia
+`lupio-sin-huellas-ia` es una skill original de Lupio. Reformula con palabras propias
+el documento "Las 20 señales de IA y los 6 pasos para hacerla premium" (AG Lab, Andrés
+Gómez, dic 2026) y le añade la adaptación a Lupio. No copia texto de terceros.
+
 ## Conductor propio
 `lupio-diseno` es una skill original de Lupio que impone el orden jerárquico
 idea → diseño final y enruta a las anteriores. No deriva de terceros.
