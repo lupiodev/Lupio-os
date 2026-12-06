@@ -55,6 +55,7 @@ skills de diseño curadas (ver `.claude/skills/ATTRIBUTION.md` para fuentes y li
 
 | Skill | Para | Origen |
 |-------|------|--------|
+| `lupio-sin-huellas-ia` | **Regla principal:** 20 señales de IA a evitar + 6 pasos premium; conteo final obligatorio | Lupio (fuente: AG Lab, reformulada) |
 | `lupio-diseno` | Conductor: orden jerárquico + routing (prioridad) | Lupio |
 | `frontend-design` | Dirección visual, tipografía, estructura, copy | Anthropic (Apache-2.0) |
 | `ui-ux-pro-max` | Reglas profesionales + checklist pre-entrega | WAAM (MIT, adaptada) |
@@ -63,6 +64,10 @@ skills de diseño curadas (ver `.claude/skills/ATTRIBUTION.md` para fuentes y li
 | `animation-vocabulary` | Nombrar un efecto de animación | emilkowalski (MIT) |
 | `review-animations` | Revisar motion de un diff | emilkowalski (MIT) |
 | `web-design-guidelines` | Auditar UI vs. Web Interface Guidelines | Vercel |
+
+**Regla principal (no negociable) en todo front/diseño: `lupio-sin-huellas-ia`.** Cero de las 20
+señales de IA, 6 pasos premium, datos reales o ninguno, y reportar el conteo de señales (objetivo 0)
+antes de dar algo por terminado. Gana el design system del proyecto si choca.
 
 Reglas: no saltar etapas · tokens antes que componentes · evitar defaults de IA ·
 QA visual con Playwright en 375/768/1280 (light y dark). Se apoya en los agentes
